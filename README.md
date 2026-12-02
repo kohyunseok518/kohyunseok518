@@ -1,5 +1,6 @@
 <pre>
   Portfolio : <a href="https://kohyunseok518.github.io/portfolio/">kohyunseok518.github.io/portfolio</a>
+  Blog      : <a href="https://view45690.tistory.com">view45690.tistory.com</a>
 </pre>
 
 ---
