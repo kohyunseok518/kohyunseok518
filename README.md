@@ -1,5 +1,4 @@
 <pre>
-  Resume    : <a href="https://kohyunseok518.github.io/resume/">kohyunseok518.github.io/resume</a>
   Portfolio : <a href="https://kohyunseok518.github.io/portfolio/">kohyunseok518.github.io/portfolio</a>
   <!-- Blog      : <a href="https://kohyunseok518.github.io">kohyunseok518.github.io</a> -->
 </pre>
@@ -8,7 +7,7 @@
 
 ### About Me
 
-실사용자 445명이 쓴 서비스를 설계·배포·운영한 백엔드 개발자입니다.
+실사용자 445명이 쓴 서비스를 설계, 배포, 운영한 백엔드 개발자입니다.
 문제가 생기면 먼저 측정하고, 재현한 뒤 고치고, 같은 방법으로 다시 확인합니다.
 
 - **[콕찔러보기](https://github.com/seoil-power-rangers)** — 축제 3일간 실사용자 445명 · 채팅 메시지 6,156건 · 서버 오류율 0.002%
